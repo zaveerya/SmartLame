@@ -1,0 +1,6 @@
+numpy
+opencv-python<5
+scikit-learn==1.9.1
+joblib
+streamlit
+pandas
